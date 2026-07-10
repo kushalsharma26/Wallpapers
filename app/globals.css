@@ -2,7 +2,7 @@
 
 :root {
   --background: #080913;
-  --foreground: #ffffff;
+  --foreground: #d60f0f;
 }
 
 html {
@@ -16,6 +16,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+  font-style: italic;
 }
 
 /* Custom Utilities for Glassmorphism */

@@ -34,21 +34,25 @@ export default function Gallery({ wallpapers }: GalleryProps) {
             key={wallpaper.id}
             className="group overflow-hidden rounded-[1.5rem] border border-white/10 bg-zinc-900/80 shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
           >
-            <div className="relative aspect-[4/5] overflow-hidden">
-              <Image
-                src={wallpaper.url}
-                alt={wallpaper.title}
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                className="object-cover transition duration-700 ease-out group-hover:scale-105"
-                unoptimized
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-              <div className="absolute inset-x-0 bottom-0 p-5">
+            <div className="relative aspect-[3/4] overflow-hidden p-2">
+              <div className="absolute inset-0 flex items-center justify-center">
+                <Image
+                  src={wallpaper.url}
+                  alt={wallpaper.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  className="object-contain transition duration-700 ease-out group-hover:scale-105"
+                  unoptimized
+                />
+              </div>
+
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+
+              <div className="absolute inset-x-0 bottom-0 p-4">
                 <div className="flex items-end justify-between gap-3">
                   <div>
-                    <h3 className="text-lg font-semibold text-white">{wallpaper.title}</h3>
-                    <p className="mt-1 text-sm text-zinc-300">by {wallpaper.author}</p>
+                    <h3 className="text-lg font-semibold text-white italic">{wallpaper.title}</h3>
+                    <p className="mt-1 text-sm text-zinc-300 italic">by {wallpaper.author}</p>
                   </div>
                   <span className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.25em] text-white/90 backdrop-blur-md">
                     {wallpaper.category}
