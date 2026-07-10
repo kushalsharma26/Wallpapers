@@ -10,45 +10,50 @@ interface GalleryProps {
 export default function Gallery({ wallpapers }: GalleryProps) {
   if (wallpapers.length === 0) {
     return (
-      <div className="flex justify-center items-center h-64 text-zinc-500">
+      <div className="flex h-64 items-center justify-center text-zinc-500">
         No wallpapers found for this category.
       </div>
     );
   }
 
   return (
-    <div className="w-full max-w-7xl mx-auto px-6 pb-24">
-      {/* Tailwind CSS Column Layout for Masonry Effect */}
+    <div className="mx-auto w-full max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
+      <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p className="text-sm uppercase tracking-[0.35em] text-zinc-400">Featured collection</p>
+          <h2 className="mt-2 text-2xl font-semibold text-white">Fresh wallpapers for every mood</h2>
+        </div>
+        <div className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-zinc-400">
+          {wallpapers.length} ready to enjoy
+        </div>
+      </div>
+
       <div className="gallery-grid">
         {wallpapers.map((wallpaper) => (
           <div
             key={wallpaper.id}
-            className="relative group break-inside-avoid overflow-hidden rounded-2xl bg-zinc-900 border border-white/5 cursor-pointer"
+            className="group overflow-hidden rounded-[1.5rem] border border-white/10 bg-zinc-900/80 shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
           >
-            {/* Image */}
-            <div className="relative w-full aspect-auto h-auto min-h-[250px]">
+            <div className="relative aspect-[4/5] overflow-hidden">
               <Image
                 src={wallpaper.url}
                 alt={wallpaper.title}
-                width={800}
-                height={1200}
-                className="w-full h-auto object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                unoptimized // Using unoptimized for external unsplash images to prevent vercel image optimization limits on dev
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition duration-700 ease-out group-hover:scale-105"
+                unoptimized
               />
-            </div>
-
-            {/* Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none flex flex-col justify-end p-6">
-              <h3 className="text-white text-xl font-semibold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                {wallpaper.title}
-              </h3>
-              <p className="text-zinc-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
-                by {wallpaper.author}
-              </p>
-              <div className="mt-4 flex gap-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-100">
-                <span className="px-3 py-1 text-xs font-medium bg-white/20 backdrop-blur-md rounded-full text-white border border-white/10">
-                  {wallpaper.category}
-                </span>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-5">
+                <div className="flex items-end justify-between gap-3">
+                  <div>
+                    <h3 className="text-lg font-semibold text-white">{wallpaper.title}</h3>
+                    <p className="mt-1 text-sm text-zinc-300">by {wallpaper.author}</p>
+                  </div>
+                  <span className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.25em] text-white/90 backdrop-blur-md">
+                    {wallpaper.category}
+                  </span>
+                </div>
               </div>
             </div>
           </div>

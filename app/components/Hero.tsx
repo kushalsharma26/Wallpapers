@@ -12,38 +12,41 @@ export default function Hero({ selectedCategory, onSelectCategory }: HeroProps) 
   const categories: Category[] = ["All", "Cars", "Landscapes"];
 
   return (
-    <section className="relative w-full h-[45vh] min-h-[400px] flex flex-col items-center justify-center overflow-hidden">
-      {/* Background with abstract gradients */}
+    <section className="relative isolate overflow-hidden border-b border-white/10 bg-[radial-gradient(circle_at_top_left,_rgba(236,72,153,0.22),_transparent_35%),radial-gradient(circle_at_bottom_right,_rgba(34,211,238,0.18),_transparent_35%),linear-gradient(135deg,_#060816_0%,_#111827_100%)] py-20 sm:py-24 md:py-28">
       <div className="absolute inset-0 z-0">
-        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-blue-600/20 blur-[100px]" />
-        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-purple-600/20 blur-[100px]" />
+        <div className="absolute left-[-8%] top-[-12%] h-56 w-56 rounded-full bg-fuchsia-500/20 blur-[120px]" />
+        <div className="absolute bottom-[-12%] right-[-6%] h-64 w-64 rounded-full bg-cyan-400/20 blur-[140px]" />
       </div>
 
-      <div className="relative z-10 flex flex-col items-center text-center px-6">
+      <div className="relative z-10 mx-auto flex max-w-6xl flex-col items-center px-6 text-center">
+        <div className="mb-5 rounded-full border border-white/10 bg-white/10 px-4 py-2 text-sm font-medium text-zinc-200 backdrop-blur-md">
+          Premium wallpapers for modern screens
+        </div>
+
         <Image
           src="/eagle.png"
           alt="Eagle Logo"
-          width={80}
-          height={80}
-          className="mb-4 drop-shadow-xl"
+          width={88}
+          height={88}
+          className="mb-5 h-20 w-20 rounded-2xl border border-white/10 object-cover shadow-2xl shadow-black/40"
         />
-        <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 drop-shadow-lg italic text-[#4A1F7F]">
-          Beautify
+
+        <h1 className="mb-5 text-5xl font-black tracking-tight text-white sm:text-6xl md:text-7xl">
+          kush wallpapers
         </h1>
-        <p className="text-lg md:text-xl text-zinc-400 max-w-2xl mb-10">
-          Discover a curated collection of high-resolution cars and landscapes to elevate your screen.
+        <p className="mb-8 max-w-2xl text-lg text-zinc-300 sm:text-xl">
+          Discover a curated collection of cinematic cars and breathtaking landscapes designed to make every screen feel premium.
         </p>
 
-        {/* Glassmorphic category filter */}
-        <div className="flex items-center gap-2 p-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
+        <div className="flex flex-wrap items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 p-1.5 shadow-lg shadow-black/20 backdrop-blur-md">
           {categories.map((category) => (
             <button
               key={category}
               onClick={() => onSelectCategory(category)}
-              className={`px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${
+              className={`rounded-full px-6 py-2.5 text-sm font-medium transition-all duration-300 ${
                 selectedCategory === category
                   ? "bg-white text-black shadow-lg"
-                  : "text-zinc-400 hover:text-white hover:bg-white/10"
+                  : "text-zinc-400 hover:bg-white/10 hover:text-white"
               }`}
             >
               {category}

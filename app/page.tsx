@@ -25,9 +25,9 @@ export default function Home() {
         <Gallery wallpapers={filteredWallpapers} />
       </div>
 
-      <footer className="w-full py-8 text-center text-zinc-300 border-t border-white/10 mt-auto">
+      <footer className="mt-auto w-full border-t border-white/10 py-8 text-center text-zinc-300">
         <p>Built with Next.js & Tailwind CSS. Images from Unsplash.</p>
-        <p className="mt-2 text-white font-medium">created by kushal</p>
+        <p className="mt-2 font-medium text-white">Created by kushal • Curated wallpapers daily</p>
       </footer>
     </main>
   );
