@@ -6,7 +6,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "kush wallpapers",
+  title: "perche",
   description: "Curated high-resolution wallpapers for your screen.",
 };
 
@@ -21,11 +21,11 @@ export default function RootLayout({
         <header className="sticky top-0 z-30 border-b border-white/10 bg-[#060816]/80 backdrop-blur-xl">
           <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-fuchsia-500 to-cyan-400 font-semibold text-black shadow-lg shadow-fuchsia-500/20">
-                KW
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white font-semibold text-black shadow-lg shadow-white/10">
+                P
               </div>
               <div>
-                <p className="text-lg font-semibold tracking-wide text-white">kush wallpapers</p>
+                <p className="text-lg font-semibold tracking-wide text-white">perche</p>
                 <p className="text-sm text-zinc-400">Premium desktop visuals</p>
               </div>
             </div>

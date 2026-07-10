@@ -32,7 +32,7 @@ export default function Hero({ selectedCategory, onSelectCategory }: HeroProps) 
         />
 
         <h1 className="mb-5 text-5xl font-black tracking-tight text-white sm:text-6xl md:text-7xl">
-          kush wallpapers
+          perche
         </h1>
         <p className="mb-8 max-w-2xl text-lg text-zinc-300 sm:text-xl">
           Discover a curated collection of cinematic cars and breathtaking landscapes designed to make every screen feel premium.

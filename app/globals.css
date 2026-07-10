@@ -5,7 +5,7 @@
 }
 
 :root {
-  --background: #05070d;
+  --background: #03040a;
   --foreground: #ffffff;
 }
 
@@ -19,6 +19,7 @@ body {
   font-family: var(--font-sans), sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 /* Custom Utilities for Glassmorphism */
