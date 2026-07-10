@@ -6,7 +6,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "perche",
+  title: "kushproject",
   description: "Curated high-resolution wallpapers for your screen.",
 };
 
@@ -25,7 +25,7 @@ export default function RootLayout({
                 P
               </div>
               <div>
-                <p className="text-lg font-semibold tracking-wide text-white">perche</p>
+                <p className="text-lg font-semibold tracking-wide text-white">kushproject</p>
                 <p className="text-sm text-zinc-400">Premium desktop visuals</p>
               </div>
             </div>

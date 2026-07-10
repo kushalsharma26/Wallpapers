@@ -1,11 +1,7 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: var(--font-inter);
-}
-
 :root {
-  --background: #03040a;
+  --background: #080913;
   --foreground: #ffffff;
 }
 
