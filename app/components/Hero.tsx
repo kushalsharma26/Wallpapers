@@ -26,13 +26,13 @@ export default function Hero({ selectedCategory, onSelectCategory }: HeroProps) 
         <Image
           src="/eagle.png"
           alt="Eagle Logo"
-          width={88}
-          height={88}
+          width={98}
+          height={98}
           className="mb-5 h-20 w-20 rounded-2xl border border-white/10 object-cover shadow-2xl shadow-black/40"
         />
 
         <h1 className="mb-5 text-5xl font-black tracking-tight text-white sm:text-6xl md:text-7xl">
-          perche
+          kushproject
         </h1>
         <p className="mb-8 max-w-2xl text-lg text-zinc-300 sm:text-xl">
           Discover a curated collection of cinematic cars and breathtaking landscapes designed to make every screen feel premium.
